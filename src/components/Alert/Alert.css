@@ -1,0 +1,19 @@
+.alert {
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-weight: 500;
+    margin: 10px 0;
+    text-align: center;
+}
+.alert-error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+}
+.alert-info {
+    background-color: #cce5ff;
+    color: #004085;
+}

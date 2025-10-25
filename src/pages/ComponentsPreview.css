@@ -1,0 +1,41 @@
+.preview-container {
+    background: #f8fafb;
+    min-height: 100vh;
+    padding: 40px;
+    color: #34656d;
+    font-family: "Poppins", sans-serif;
+}
+
+.preview-title {
+    text-align: center;
+    font-size: 28px;
+    color: #34656d;
+    margin-bottom: 20px;
+}
+
+.preview-section {
+    background: white;
+    border-radius: 16px;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 10px rgba(52, 101, 109, 0.1);
+    transition: all 0.3s ease;
+}
+
+.preview-section:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(52, 101, 109, 0.15);
+}
+
+.preview-section h3 {
+    border-bottom: 2px solid #34656d;
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+}
+
+.preview-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
